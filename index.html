@@ -7,8 +7,8 @@
 <meta name="description" content="엄마에게 도착할 때까지 아빠의 마지막 머리카락을 지켜라!">
 <title>최후의 한 올</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='24' r='13' fill='%23d99b74'/><path d='M16 12Q17 4 9 3' stroke='%23110a08' stroke-width='2.4' fill='none' stroke-linecap='round'/></svg>">
-  <script type="module" crossorigin src="./assets/index-jLZwNufn.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Ht1EzeSt.css">
+  <script type="module" crossorigin src="./assets/index-HTz_Ub5l.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C1GIBRr2.css">
 </head>
 <body>
 <main id="stage" data-mode="loading">
@@ -20,6 +20,7 @@
     <div class="chip" id="rootChip"><svg viewBox="0 0 16 28" aria-hidden="true"><path d="M12 1Q5 8 7 19" stroke="#fff" stroke-width="2.200" fill="none" stroke-linecap="round"/><ellipse cx="7" cy="22.500" rx="4.200" ry="5" fill="#fff"/></svg><span id="bar"><u id="lag"></u><u id="fill"></u></span><b id="pct">100%</b></div>
   </header>
   <p id="loading">목마 태우는 중…</p>
+  <p id="banner" aria-live="polite"></p>
   <p id="bubble" aria-live="polite">여기야!</p>
   <div id="slider" aria-hidden="true"><svg viewBox="0 0 12 20"><path d="M10 2 2 10l8 8"/></svg><span><em id="knob"></em></span><svg viewBox="0 0 12 20"><path d="m2 2 8 8-8 8"/></svg></div>
   <div id="hint" aria-hidden="true"><svg viewBox="0 0 40 48"><path d="M15 26V7a4 4 0 0 1 8 0v14l9 2.500q5 1.500 4 7l-2 10q-1 5-6 5h-7q-4 0-6-3L5 29q-2-4 1.500-5T13 27z" fill="#fff" stroke="#2b1d14" stroke-width="2.400" stroke-linejoin="round"/></svg></div>
@@ -27,13 +28,14 @@
     <h1>최후의 한 올</h1>
     <p id="caption">좌우로 스와이프하여 머리카락을 움직여 피하세요</p>
     <button id="start" class="go wait">시작</button>
+    <button id="resume" class="link wait" hidden></button>
   </section>
   <section id="result" class="panel" hidden>
     <h2 id="line"></h2>
     <p id="record"></p>
     <p id="best"></p>
     <button id="again" class="go">다시 하기</button>
-    <button id="cont" hidden></button>
+    <button id="cont" class="link" hidden></button>
   </section>
   <button id="tap" class="panel" hidden><b>최후의 한 올</b><span>화면을 터치하세요</span></button>
   <button id="pause" class="panel" hidden><b>잠깐 멈췄어요</b><span>화면을 누르면 이어서 합니다</span></button>
