@@ -1,0 +1,42 @@
+{
+  "version": "0.2",
+  "durationSec": 150,
+  "distanceM": 100,
+  "rootMax": 100,
+  "damagePerHit": 20,
+  "fixedHz": 60,
+  "dragTravelWidth": 0.26,
+  "springHz": 3.6,
+  "dampingRatio": 0.76,
+  "maxAngleDeg": 65,
+  "gripPointFraction": 0.72,
+  "hitHalfWidth": 0.42,
+  "doubleCenters": [-0.68, 0.68],
+  "hitWindowSec": 0.067,
+  "retractSec": 0.25,
+  "blindSec": 5.5,
+  "healPerCleanStage": 10,
+  "types": {
+    "reach": {"windupSec":1.1,"lockedSec":0.78},
+    "quick": {"windupSec":0.8,"lockedSec":0.55},
+    "feint": {"windupSec":1.22,"lockedSec":0.48},
+    "follow": {"windupSec":1.12,"lockedSec":0.4},
+    "double": {"windupSec":1,"lockedSec":0.7},
+    "jab": {"windupSec":0.62,"lockedSec":0.45},
+    "slap": {"windupSec":1.15,"lockedSec":0.5}
+  },
+  "sections": 10,
+  "eventFields": ["closeSec","type","screenSide"],
+  "events": [
+    [3,"reach","R"], [6.2,"reach","R"], [9.4,"reach","R"], [12.6,"reach","R"],
+    [18,"reach","L"], [20.8,"reach","R"], [23.5,"reach","L"], [26.1,"reach","R"], [28.6,"quick","L"],
+    [32.6,"quick","R"], [34.7,"quick","L"], [36.7,"quick","L"], [38.7,"quick","R"], [40.6,"quick","L"], [42.4,"quick","R"], [44.1,"quick","L"],
+    [47.8,"feint","L"], [49.9,"quick","R"], [52.1,"feint","R"], [54,"quick","L"], [56.1,"feint","L"], [57.8,"quick","R"], [59.4,"quick","L"],
+    [63,"double","both"], [65,"quick","R"], [67.1,"double","both"], [69.3,"reach","L"], [71.4,"double","both"], [73.1,"quick","R"], [74.6,"quick","L"],
+    [78.2,"slap","both"], [80.2,"quick","L"], [82.2,"reach","R"], [85,"slap","both"], [87,"quick","R"], [88.9,"quick","L"],
+    [92.8,"follow","L"], [94.6,"quick","R"], [96.5,"follow","R"], [98.2,"quick","L"], [100,"follow","L"], [101.7,"follow","R"], [103.2,"quick","L"], [104.6,"quick","R"],
+    [107.6,"jab","R"], [108.6,"jab","L"], [110.6,"jab","L"], [111.6,"jab","R"], [113.6,"jab","R"], [114.6,"jab","L"], [115.6,"jab","R"], [117.6,"jab","L"], [118.6,"jab","R"], [119.6,"jab","L"],
+    [122.6,"slap","both"], [124.6,"quick","R"], [126.5,"double","both"], [128.5,"slap","both"], [130.5,"jab","L"], [131.5,"jab","R"], [133.2,"feint","L"], [134.6,"quick","R"],
+    [137.4,"follow","R"], [139.1,"double","both"], [140.3,"jab","L"], [141.3,"jab","R"], [143.1,"slap","both"], [145.1,"follow","L"], [146.8,"feint","R"], [148.2,"double","both"], [149.5,"quick","L"]
+  ]
+}

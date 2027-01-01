@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#4d6b2f">
+<meta name="description" content="엄마에게 도착할 때까지 아빠의 마지막 머리카락을 지켜라!">
+<title>최후의 한 올</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='24' r='13' fill='%23d99b74'/><path d='M16 12Q17 4 9 3' stroke='%23110a08' stroke-width='2.4' fill='none' stroke-linecap='round'/></svg>">
+  <script type="module" crossorigin src="./assets/index-DpIK-w-7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DxXCISFM.css">
+</head>
+<body>
+<main id="stage" data-mode="loading">
+  <canvas id="view" aria-label="아들의 손을 피해 머리카락 한 올을 좌우로 움직이는 게임"></canvas>
+  <canvas id="debug" hidden></canvas>
+  <div id="lids" aria-hidden="true"><i></i><i></i><b>✦ ✧ ✦</b><p>아야! 앞이 안 보여!</p></div>
+  <header id="hud">
+    <div class="chip" id="distChip"><b id="dist">100.0</b><i>m</i><span id="road" role="progressbar" aria-label="엄마까지 걸어온 거리" aria-valuemin="0" aria-valuemax="100"><u id="done"></u><svg id="dad" viewBox="0 0 24 30"><path d="M12 9q.5-6-5-7" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/><circle cx="12" cy="18" r="10" fill="#e29a6c" stroke="#fff" stroke-width="1.600"/><path d="m6 14 4 1.500M18 14l-4 1.500" stroke="#22160f" stroke-width="2" stroke-linecap="round"/><circle cx="8.500" cy="18" r="1.500" fill="#22160f"/><circle cx="15.500" cy="18" r="1.500" fill="#22160f"/><path d="M9 23.500h6" stroke="#22160f" stroke-width="1.800" stroke-linecap="round"/></svg><svg id="mom" viewBox="0 0 40 40"><path d="M20 1C9 1 6 9 6 16c0 5-4 7-3 12 1 4 5 3 5 7h24c0-4 4-3 5-7 1-5-3-7-3-12C34 9 31 1 20 1z" fill="#5b3020" stroke="#fff" stroke-width="1.400"/><path d="M5 40q1-9 15-9t15 9z" fill="#ff7d6b"/><path d="M16 27h8v5q-4 4-8 0z" fill="#eeb48f"/><path d="M10.500 17q0 13 9.500 13t9.500-13q0-8-9.500-8t-9.500 8z" fill="#ffd3b3"/><path d="M9.500 19Q10 10 24 8q5 2 6.500 11 2-14-10.500-14T9.500 19z" fill="#5b3020"/><path d="M13 18.500q2.300-2.600 4.600 0M22.400 18.500q2.300-2.600 4.600 0M12.800 18.300l-1.500-1.200M27.200 18.300l1.500-1.200" stroke="#22160f" stroke-width="1.500" stroke-linecap="round"/><circle cx="13" cy="22" r="1.900" fill="#ff9d8d"/><circle cx="27" cy="22" r="1.900" fill="#ff9d8d"/><path d="M16 23.500q4-1.500 8 0-1 4-4 4t-4-4z" fill="#e0283c"/><circle cx="9.600" cy="24.500" r="1.500" fill="#ffd23f"/><circle cx="30.400" cy="24.500" r="1.500" fill="#ffd23f"/><rect x="5" y="36" width="30" height="14" rx="7" fill="#fff"/><text x="20" y="46.600" text-anchor="middle" font-size="11" font-weight="900" fill="#d9304a">엄마</text></svg></span></div>
+    <div class="chip" id="rootChip"><svg viewBox="0 0 16 28" aria-hidden="true"><path d="M12 1Q5 8 7 19" stroke="#fff" stroke-width="2.200" fill="none" stroke-linecap="round"/><ellipse cx="7" cy="22.500" rx="4.200" ry="5" fill="#fff"/></svg><span id="bar"><u id="lag"></u><u id="fill"></u></span><b id="pct">100%</b></div>
+  </header>
+  <p id="loading">목마 태우는 중…</p>
+  <p id="bubble" aria-live="polite">여기야!</p>
+  <div id="slider" aria-hidden="true"><svg viewBox="0 0 12 20"><path d="M10 2 2 10l8 8"/></svg><span><em id="knob"></em></span><svg viewBox="0 0 12 20"><path d="m2 2 8 8-8 8"/></svg></div>
+  <div id="hint" aria-hidden="true"><svg viewBox="0 0 40 48"><path d="M15 26V7a4 4 0 0 1 8 0v14l9 2.500q5 1.500 4 7l-2 10q-1 5-6 5h-7q-4 0-6-3L5 29q-2-4 1.500-5T13 27z" fill="#fff" stroke="#2b1d14" stroke-width="2.400" stroke-linejoin="round"/></svg></div>
+  <section id="title" class="panel">
+    <h1>최후의 한 올</h1>
+    <p id="caption">좌우로 쓸어 한 올을 지켜라</p>
+    <button id="start" class="go">시작</button>
+  </section>
+  <section id="result" class="panel" hidden>
+    <h2 id="line"></h2>
+    <p id="record"></p>
+    <p id="best"></p>
+    <button id="again" class="go">다시 하기</button>
+    <button id="cont" hidden></button>
+  </section>
+  <button id="pause" class="panel" hidden><b>잠깐 멈췄어요</b><span>화면을 누르면 이어서 합니다</span></button>
+  <button id="mute" aria-label="소리 끄기" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16 8.500q3 3.500 0 7M18.500 6q5 6 0 12"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg></button>
+  <button id="calm" aria-label="흔들림과 진동 줄이기" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="8" y="4" width="8" height="16" rx="2"/><path class="on" d="M4.500 8v8M19.500 8v8M1.800 10v4M22.200 10v4"/><path class="off" d="m3 3 18 18"/></svg></button>
+  <b id="pop" aria-hidden="true">아슬!</b>
+  <p id="error" hidden></p>
+</main>
+</body>
+</html>
